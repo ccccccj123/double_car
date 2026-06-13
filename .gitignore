@@ -1,0 +1,25 @@
+# Workspace metadata
+.metadata/
+
+# Build outputs
+**/Debug/
+**/Release/
+**/*.o
+**/*.d
+**/*.elf
+**/*.hex
+**/*.map
+
+# Local/generated assistant artifacts
+**/docs/superpowers/
+
+# Archives and non-project attachments
+*.zip
+*.7z
+*.rar
+*.doc
+*.docx
+
+# Root-level scratch files that are not part of the two ADS projects
+/TXZ_pid.c
+/TXZ_pid.h
